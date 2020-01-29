@@ -24,7 +24,7 @@ In this Chapter you must describe JUST the RESTful API, NOT THE CLIENT. Remember
 
 </details>
 
-Hello Hello
+---
 
 ---
 <details>
@@ -92,6 +92,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 ---
 
 :pencil2: *Write here your description*
+Hello Hello
 
 ## Main concepts and relations
 ---
