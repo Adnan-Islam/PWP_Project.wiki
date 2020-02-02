@@ -1,4 +1,4 @@
-||**Programmable Web Project** </br> ;nbsp;nbsp <strong> *Spring 2020* </strong>|
+||**Programmable Web Project** </br> &nbsp &nbsp <strong> *Spring 2020* </strong>|
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
 |**Project title** |  Booking Management System  |                       
