@@ -91,7 +91,14 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+RESTful API Description
+ 
+API (Application Programing Interface) is an interface made with a set of functions that permit access to programmers to gather data or get access to a specific feature of an application, or services. Web API is basically a function that helps to response to clients’ request. Eventually it is an API that is developed employing HTTP protocols. To illustrate, we can simply take the example of restaurant where customer usually order their food and waiter/waitress is responsible to take the order and forward it to kitchen. Following by, kitchen is responsible to make the food ready and handover to waiter. Successively, waiter deliver the food to customer table. Considering this example, we can say waiter act as an API here. Thus, it can be mentioned that Web API is a functionality that works over web provide seamless service, mainly take the customer request and response to that request. 
+
+For RESTful API, it refers to a RESTful web service which is created based on the REST (Representational State Transfer) technology. It is an architectural style that mostly used in communications in terms of web services development. RESTful API uses HTTP requests in different forms to get the data. For instance; GET is used to retrieve a resource, PUT is used to modify the current state of resource, POST is to create a new resource, and DELETE is applied to delete any resource.
+ 
+In case of our Web API – Booking Management System – it provides some functionalities to users such as; adding a new entry or edit already submitted information in order to make a booking or reservation online. Besides, it will assist any event organizer, or anyone wants a booking system with some functionalities that will permit users to make request to reserve a bookable event. We believe after developing this API, we will be able to provide service to real life events or issues which is the fundamental reason to develop this type of API. In our point of view, a developer would like to integrate this API into their application due to its simplicity and performance. Because, developers can use this API to organize any events that requires functionalities of acceptance of receiving request and responding to that request at the same time. By using our API, developer would be able to create an application that will serve intended clients smoothly in their expected way. 
+
 
 
 ## Main concepts and relations
@@ -194,7 +201,16 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text*
+API uses
+
+Our developed API – Booking Management System - can be used by large number of clients such as; library booking system, appointment reservation, rent-a-car booking system, and so on.
+ 
+Client – 1: For library booking system, our API can be useful. Mostly in library booking system books are classified based on different information such as; field of study, author name, publishing year, genre etc. So, whenever a student would like to reserve a book, s/he can see whether the book is available or not during the expected timeframe. Even if one book is reserved by someone, then others can also see the booking time along with user information. API can also be used for room reservation in library premises.
+
+Client – 2: We also think our API would be useful for any appointment reservation such as; doctor appointment. In terms of visiting a doctor, people can see the available time slot and they can confirm their suitable timing. From the doctor point of view, s/he can set up the available time in the system and can also see how many patients need to be treated each day.
+
+In a smaller picture, our API can be employed to the sector such as; rent-a-car booking, apartment booking. Besides, in a bigger picture, for hotel booking system, trip reservation, flight booking system our API would be very fruitful.  
+
 
 
 
