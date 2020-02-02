@@ -224,7 +224,26 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+One of the APIs that we are going to inspire its architecture and design in our API is eBay sell and buy APIs. The but APIs allow developers to integrate searching, finding and buying eBay inventory into websites and apps. While eBay’s selling APIs enable retailers and third-party developers to manage all aspects of their eBay business by programmatically integrating with eBay’s selling infrastructure. 
+<br>
+Older versions of its APIs are using SOAP as a messaging protocol for exchanging structured information, but newer versions are using Rest as their messaging protocols.
+<br>
+The selling APIs offer two types of operation to developers: 1. Individual operation in real-time 2. Bulk operation. The second one is handy for those who want to upload their abundant merchants in their inventory. eBay has provided a wide list of APIs for third-party clients to take advantage of the website like Account API, Inventory API, Marketing API and etc. Each one of these APIs has provided a full set of CRUD(Create, Read, Update and Delete) operations.
+Ex, Inventory API is used to create and manage inventory, and then to publish and manage this inventory on an eBay marketplace. It has POST and GET method to create and get locations of the inventories and other methods for inserting and retrieving items in them.
+<br>
+To give an example of clients who are using eBay APIs can be indicated all those small companies that sell their merchants on eBay_Instead of using the website itself that is quite cumbersome for managing the inventory, they use eBay APIs like offer methods which are available under the Inventory API.
+<ul>
+<li>createOffer <strong>POST</strong> </li>
+<li>updateOffer <strong>PUT</strong> </li>
+<li>deleteOffer <strong>DELETE </strong> </li>
+<li>getOffer    <strong>GET</strong> </li>
+</ul>
+Another example can be Amazon Marketplace Web Service which enables high levels of selling automation.
+References:
+<ul>
+<li>https://developer.amazon.com/ </li>
+<li>https://www.developer.ebay.com/ </li>
 
 
 
