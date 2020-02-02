@@ -1,4 +1,4 @@
-# Important information for Deadline 1
+``# Important information for Deadline 1
 
 
 :bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 1** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
@@ -140,9 +140,22 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: 
+<bloquote>
+
+The API is intended to be used by users and provide some specific functionality to each user. In the environment that the API provides to the users there is a list of users and there is a list of bookables. 
+
+A bookable is something that users can request to make a reservation for or create new ones for other users to make reservations. Each bookable contains detailed information and a reference to the owner user, also it may contain 0 or more additional resources and 0 or more slots for booking. 
+
+Each slot is connected to its owner bookable and represents a time slot for it. It contains information about the date, the time, and the availability of a reservation. After a reservation is done for a slot, the availability becomes false for that slot and it starts keeping a reference to the user who made the reservation.
+
+For completion of a reservation, a user needs to send a request for a specific slot to the owner user of that slot and then the owner user should accept that request. A request has an owner user, a receiver user and a reference to the slot that is wanted to be reserved. 
+
+Users are agents in the environment who performs all the actions on bookables and requests. A user can add a new bookable, edit an existing one, organize slots for a bookable, accept or reject any request made for a slot of any bookable, or make requests for any bookables created by other users. A user can also access the information of bookables or previous requests related with him/her without applying a change on them.
+</bloquote>
 
 
+![](https://i.ibb.co/mGCQR8H/Untitled-Diagram-ERD-Habit-Tracker-app.png)
 
 ## API uses
 ---
