@@ -269,6 +269,7 @@ To give an example of clients who are using eBay APIs can be indicated all those
 <li>getOffer    <strong>GET</strong> </li>
 </ul>
 Another example can be Amazon Marketplace Web Service which enables high levels of selling automation.
+In terms of the booking system, we couldn't find any suitable web API, although we can use these two APIs as our reference since they have lots of methods for managing user, buying and selling items which can be somehow assumed as a booking system.
 References:
 <ul>
 <li>https://developer.amazon.com/ </li>
