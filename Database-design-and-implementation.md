@@ -106,14 +106,41 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 ---
 
-:pencil2: *The table can have the following structure*
+:pencil2: 
+1. **user** : The table contains informations of users.
+*  id (Integer, Not Null, Primary Key)
+*  name (String(64), Not Null): Name of the user 
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+2. **bookable** : The table contains informations for bookables owned by users.
+*  id (Integer, Not Null, Primary Key)
+*  user_id (Integer, Not Null, Foreign Key - user.id)
+*  name (String(64), Not Null): Name of the bookable
+*  details (String(128), Nullable): Optional detailed information for bookable
+
+3. **resource_link** : The table contains some resource links as data. Each data owned by one bookable.
+*  id (Integer, Not Null, Primary Key)
+*  bookable_id (Integer, Not Null, Foreign Key - bookable.id) : Owner Bookable
+*  url (String(128), Not Null): Url for resource
+
+4. **slot** : The table contains data about slots, which are owned by bookables and can be requested by other users to reserve if available.
+*  id (Integer, Not Null, Primary Key)
+*  bookable_id (Integer, Not Null, Foreign Key - bookable.id) : Owner Bookable
+*  owner_id (Integer, Not Null, Foreign Key - user.id) : Owner User , same as owner User of the owner Bookable.
+*  client_id (Integer, Nullable, Foreign Key - user.id) : Default value is Null, meaning not reserved yet. After reserved the value is the id of the client User who reserved this slot.
+*  availability (Boolean, Not Null) : Default value is True, meaning it is not reserved yet and can be reserved by some other User.
+*  starting_time (Datetime, Not Null) : The starting time of the time period represented by this Slot instance. Default value is the time this entry created. 
+*  ending_time (Datetime, Not Null) : The ending time of the time period represented by this Slot instance.
+
+5. **book_request** : The table contains the request entries which are made by some users to other users for reserving slots. Each entry contains information about the specific request. Each request is owned by one Slot.
+*  id (Integer, Not Null, Primary Key)
+*  slot_id (Integer, Not Null, Foreign Key - slot.id) : Owner Slot
+*  sender_id (Integer, Not Null, Foreign Key - user.id) : Sender User, whom this request sent by.
+*  receiver_id (Integer, Not Null, Foreign Key - user.id) : Receiver User, same as the owner User of the owner Slot, whom this request sent to.
+*  approved (Boolean, Nullable) : Default values is Null, meaning Receiver User has not responded this request yet. True means this Request is accepted, False means this Request is rejected by the Receiver User.
+
+
+![](https://i.ibb.co/wrwrn8Q/indir.png)
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
