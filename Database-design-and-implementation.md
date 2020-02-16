@@ -276,8 +276,8 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Database design and implementation|Kursat|4h| 
-|Database creation and populating|Hassan|4h| 
-|Database testing|Adnan|4h| 
-|||| 
+|Database design |Kursat|3h| 
+|Database implementation, creation and populating|Hassan|6h| 
+|Database testing|Adnan|3h| 
+|Database testing and fixing bugs|Kursat, Adnan|4h| 
 |||| 
