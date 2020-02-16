@@ -99,6 +99,7 @@ For RESTful API, it refers to a RESTful web service which is created based on th
  
 In case of our Web API – Booking Management System – it provides some functionalities to users such as; adding a new entry or edit already submitted information in order to make a booking or reservation online. Besides, it will assist any event organizer, or anyone wants a booking system with some functionalities that will permit users to make request to reserve a bookable event. We believe after developing this API, we will be able to provide service to real life events or issues which is the fundamental reason to develop this type of API. In our point of view, a developer would like to integrate this API into their application due to its simplicity and performance. Because, developers can use this API to organize any events that requires functionalities of acceptance of receiving request and responding to that request at the same time. By using our API, developer would be able to create an application that will serve intended clients smoothly in their expected way. 
 
+Our API is useful for small companies or start up business as its being generic one. It can be fitted to any reservation system or booking system. This API will bring real time benefits by providing smooth service with low cost. We can ensure that using our API developers would be able to deliver effortless service for their users.  
 
 
 ## Main concepts and relations
