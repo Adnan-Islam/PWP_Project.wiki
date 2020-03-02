@@ -117,8 +117,21 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|User collection      |/api/user/             |                      |
+|User item       |/api/user/{userID}/              |                      |
+|Bookables of a User|/api/user/{userID}/my_bookables/||
+|Bookable item of a User|/api/user/{userID}/my_bookables/{bookableID}||
+|Bookables collection|/api/user/{userID}/bookables/||
+|Bookable item|/api/user/{userID}/bookables/{bookableID}||
+|Slots of a User|/api/user/{userID}/my_bookables/{bookableID}/slots/||
+|Slot item of a user|/api/user/{userID}/my_bookables/{bookableID}/slots/{slotID}||
+|Slots collection of a bookable|/api/user/{userID}/bookables/{bookableID}/slots/||
+|Bookrequest to a slot|/api/user/{userID}/bookables/{bookableID}/slots/{slotID}/bookrequest||
+|received bookrequest of a user|/api/user/{userID}/received_bookrequests||
+|bookrequest of a user|/api/user/{userID}/received_bookrequests/{bookrequestID}/||
+|sent bookrequest of a user|/api/user/{userID}/sent_bookrequests||
+
+
 
 
 :pencil2: *Draw here your state machine diagram*
