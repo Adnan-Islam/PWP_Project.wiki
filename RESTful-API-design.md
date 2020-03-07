@@ -314,8 +314,8 @@ As we have practiced the Resource-Oriented Architecture (ORA), therefore we will
 1.	Addressability 
 2.	Uniform interface
 3.	Connectedness
-4.	Statelessness
-</br></br>
+4.	Statelessness </br></br>
+
 Addressability is the most important aspect for any web site or application, from user point of view. It provides the functionality to the user easily reach to any specific document or page of any website. Besides, with the feature of addressability user can save an address of specific file or objects. Users can bookmark it and latterly by clicking that user can easily reach to designated file. Addressability also provides the functionality of sharing link, printing link in a book and readers can easily find the resources with that link. </br>
 Considering our API, it is addressable and no error regarding addressability. For example, with the link of /api/user/{userID}/bookables/, a user can see all the bookable items. Additionally, /api/user/{userID}/bookables/{bookableID}/slots/{slotID}/bookrequest with this link user can save address of their book request, so next time user can directly go to book request page. This whole functionality represents the addressability of our API. </br></br>
 
