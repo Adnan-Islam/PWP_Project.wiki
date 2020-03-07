@@ -117,19 +117,19 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|User collection      |/api/user/             |                      |
-|User item       |/api/user/{userID}/              |                      |
-|Bookables of a User|/api/user/{userID}/my_bookables/||
-|Bookable item of a User|/api/user/{userID}/my_bookables/{bookableID}||
-|Bookables collection|/api/user/{userID}/bookables/||
-|Bookable item|/api/user/{userID}/bookables/{bookableID}||
-|Slots of a User|/api/user/{userID}/my_bookables/{bookableID}/slots/||
-|Slot item of a user|/api/user/{userID}/my_bookables/{bookableID}/slots/{slotID}||
-|Slots collection of a bookable|/api/user/{userID}/bookables/{bookableID}/slots/||
-|Bookrequest to a slot|/api/user/{userID}/bookables/{bookableID}/slots/{slotID}/bookrequest||
-|received bookrequest of a user|/api/user/{userID}/received_bookrequests||
-|bookrequest of a user|/api/user/{userID}/received_bookrequests/{bookrequestID}/||
-|sent bookrequest of a user|/api/user/{userID}/sent_bookrequests||
+|User collection      |/api/user/             | A collection of all Users in the system (Only for adding new User - POST)|
+|User item       |/api/user/{userID}/              | A single User item, for both displaying and editing purposes|
+|Bookables collection of a User|/api/user/{userID}/my_bookables/| Bookable collection owned by the User, for displaying as a list and adding a new one |
+|Bookable item of a User|/api/user/{userID}/my_bookables/{bookableID}| A single Bookable item owned by the User, for both displaying and editing purposes|
+|Bookables collection|/api/user/{userID}/bookables/| A collection of all Bookables in the system, only for displaying purpose|
+|Bookable item|/api/user/{userID}/bookables/{bookableID}| A single Bookable item, accessible for all users|
+|Slots of a Bookable owned by the User|/api/user/{userID}/my_bookables/{bookableID}/slots/|A collection of slots for a specific Bookable of a User, for displaying as a list and adding a new one|
+|Slot item of a Bookable owned by the User|/api/user/{userID}/my_bookables/{bookableID}/slots/{slotID}|A single slot for a specific Bookable of a User, for displaying and editing purposes|
+|Slots collection of a bookable|/api/user/{userID}/bookables/{bookableID}/slots/|Slots of a specific Bookable, accesible for all users|
+|Bookrequest to a slot|/api/user/{userID}/bookables/{bookableID}/slots/{slotID}/bookrequest|Creating a new bookrequest for a specific slot(Only POST)|
+|received bookrequest of a user|/api/user/{userID}/received_bookrequests|A collection of BookRequests that are sent to the user|
+|bookrequest item|/api/user/{userID}/received_bookrequests/{bookrequestID}/|A single BookRequest item that is sent to the user|
+|sent bookrequest of a user|/api/user/{userID}/sent_bookrequests|A collection of BookRequests that are sent by the user|
 
 
 
@@ -176,11 +176,19 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|User collection||||Add a new User item||
+|User item       |Display the information of the User|Update User item|||Delete User item|
+|Bookables collection of a User|Display the Bookables of the user as a list|||Add a new Bookable item for the User||
+|Bookable item of a User|Display the information of the Bookable item of the user|Update the information|||Delete the Bookable item|
+|Bookables collection|Display all the Bookables in the system|||||
+|Bookable item|Display the information of a specific Bookable item|||||
+|Slots of a Bookable owned by the User|Display the slots of the Bookables of the user as a list|||Add a new Slot item to the Bookable||
+|Slot item of a Bookable owned by the User|Display the information of a single Slot item owned by the User of a Bookable|Update the Slot item|||Delete the Slot item|
+|Slots collection of a bookable|Display the Slots of a Bookable as a List|||||
+|Bookrequest to a slot||||Create a new BookRequest for the slot using the User as sender||
+|received bookrequest of a user|Display BookRequests sent to the User as a list|||||
+|bookrequest item|Display the information of a BookRequest|Accept or reject the BookRequest (Update information of the BookRequest||||
+|sent bookrequest of a user|Display BookRequests sent by the User as a list||||| 
 
 
 
