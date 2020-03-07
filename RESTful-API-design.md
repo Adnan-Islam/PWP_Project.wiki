@@ -120,16 +120,16 @@ You can get a maximum of 2.5 points after completing this section.
 |User collection      |/api/user/             | A collection of all Users in the system (Only for adding new User - POST)|
 |User item       |/api/user/{userID}/              | A single User item, for both displaying and editing purposes|
 |Bookables collection of a User|/api/user/{userID}/my_bookables/| Bookable collection owned by the User, for displaying as a list and adding a new one |
-|Bookable item of a User|/api/user/{userID}/my_bookables/{bookableID}| A single Bookable item owned by the User, for both displaying and editing purposes|
+|Bookable item of a User|/api/user/{userID}/my_bookables/{bookableID}/| A single Bookable item owned by the User, for both displaying and editing purposes|
 |Bookables collection|/api/user/{userID}/bookables/| A collection of all Bookables in the system, only for displaying purpose|
-|Bookable item|/api/user/{userID}/bookables/{bookableID}| A single Bookable item, accessible for all users|
+|Bookable item|/api/user/{userID}/bookables/{bookableID}/| A single Bookable item, accessible for all users|
 |Slots of a Bookable owned by the User|/api/user/{userID}/my_bookables/{bookableID}/slots/|A collection of slots for a specific Bookable of a User, for displaying as a list and adding a new one|
-|Slot item of a Bookable owned by the User|/api/user/{userID}/my_bookables/{bookableID}/slots/{slotID}|A single slot for a specific Bookable of a User, for displaying and editing purposes|
+|Slot item of a Bookable owned by the User|/api/user/{userID}/my_bookables/{bookableID}/slots/{slotID}/|A single slot for a specific Bookable of a User, for displaying and editing purposes|
 |Slots collection of a bookable|/api/user/{userID}/bookables/{bookableID}/slots/|Slots of a specific Bookable, accesible for all users|
-|Bookrequest to a slot|/api/user/{userID}/bookables/{bookableID}/slots/{slotID}/bookrequest|Creating a new bookrequest for a specific slot(Only POST)|
-|received bookrequest of a user|/api/user/{userID}/received_bookrequests|A collection of BookRequests that are sent to the user|
+|Bookrequest to a slot|/api/user/{userID}/bookables/{bookableID}/slots/{slotID}/bookrequest/|Creating a new bookrequest for a specific slot(Only POST)|
+|received bookrequest of a user|/api/user/{userID}/received_bookrequests/|A collection of BookRequests that are sent to the user|
 |bookrequest item|/api/user/{userID}/received_bookrequests/{bookrequestID}/|A single BookRequest item that is sent to the user|
-|sent bookrequest of a user|/api/user/{userID}/sent_bookrequests|A collection of BookRequests that are sent by the user|
+|sent bookrequest of a user|/api/user/{userID}/sent_bookrequests/|A collection of BookRequests that are sent by the user|
 
 
 
@@ -309,26 +309,26 @@ You can get a maximum of 8.0 points in this section:
 
 </details>
 
-REST stands for Representational State Transfer. Representational State mainly refers to the current state of an object. The common practice is the objects are stored on a server inside a database. This thing can include user information, it could be information about current temperature of a particular location and so on. Considering our API, Booking Management System, it is about user information, information about bookable items, information about specific timing of reservation etc. </br></br>
+REST stands for Representational State Transfer. Representational State mainly refers to the current state of an object. The common practice is the objects are stored on a server inside a database. This thing can include user information, it could be information of a particular bookable and so on. Considering our API, Booking Management System, it is about user information, information about bookable items, information about specific timing of reservation etc. </br></br>
 As we have practiced the Resource-Oriented Architecture (ORA), therefore we will be focusing on the following four principles of RESTful API: 
 1.	Addressability 
 2.	Uniform interface
 3.	Connectedness
 4.	Statelessness </br></br>
 
-Addressability is the most important aspect for any web site or application, from user point of view. It provides the functionality to the user easily reach to any specific document or page of any website. Besides, with the feature of addressability user can save an address of specific file or objects. Users can bookmark it and latterly by clicking that user can easily reach to designated file. Addressability also provides the functionality of sharing link, printing link in a book and readers can easily find the resources with that link. </br>
-Considering our API, it is addressable and no error regarding addressability. For example, with the link of /api/user/{userID}/bookables/, a user can see all the bookable items. Additionally, /api/user/{userID}/bookables/{bookableID}/slots/{slotID}/bookrequest with this link user can save address of their book request, so next time user can directly go to book request page. This whole functionality represents the addressability of our API. </br></br>
+**Addressability** is the most important aspect for any web site or application, from user point of view. It provides the functionality to the user easily reach to any specific document or page of any website. Besides, with the feature of addressability user can save an address of specific file or objects. Users can bookmark it and latterly by clicking that user can easily reach to designated file. Addressability also provides the functionality of sharing link, printing link in a book and readers can easily find the resources with that link. </br></br>
 
-Uniform Interface makes any two services as similar as any two websites. Without the uniform interface, it would be hard to define how each service expected to receive and send information. The rules might even be different for different resources within a single service. </br>
-Our API uses the uniform interface correctly as user is not required to understand behind the scene structure, they don’t need to mention how they would like to receive data. The data would be represented according to the method applied such as GET, PUT and so on. We have provided a table describing the uniform interfaces of all possible resources. </br></br>
+Considering our API, it is **addressable** and no error regarding addressability. For example, with the link of /api/user/{userID}/bookables/, a user can see all the bookable items. Additionally, /api/user/{userID}/bookables/{bookableID}/slots/{slotID}/ with this link user can save address of a specific slot item in the system, so next time user can directly go to slot information page if the slot is still in the system. As can be seen from the diagram and tables above each resource in our API is addressable meaning it is accessible directly via an address  without the need of being in any different state in the API</br></br>
 
-Statelessness means that every HTTP request occurs in a complete isolated situation. To be specific, server never store data on a specific request when practice statelessness. When the client makes an HTTP request, it includes all information necessary for the server to fulfil that request. The server never relies on information from previous requests. If that information was important, the client would have sent it again in this request. </br>
-We have  employed Statelessness feature in our API as whenever a user would like to book a request, they just need to prove their credential, and as long as it is approved, no data is saved in server regarding the request detail. Therefore, whenever next time the user would like to book a new request, he/she is required to provide credential again. </br></br>
+Our API uses the **uniform interface** correctly as all the resources mentioned at the tables above act like they are supposed to do according to the HTTP methods GET, PUT, PATCH, POST, DELETE. It is impossible to change a value of any resource with a GET request, POST is only used to create a new entity, PUT is only used to update an entity, DELETE is only used to delete an entity and PATCH is not used in our API.</br>
 
-Connectedness refers to the structure of connection of different links of other resources in order to get required information. Representations are not always serialized data structures, sometimes they also contain link to other resources. In most RESTful services, representations are hypermedia. </br>
-In our API, as we have practiced hypermedia structure, so links are connected to get access to other resources. This is evident with the given resources name and URL in the table. To exemplify, in order to get information about bookable item of a user the link is /api/user/{userID}/my_bookables/{bookableID}, whereas for the information about slots of a user and slot item of a user the links are /api/user/{userID}/my_bookables/{bookableID}/slots/ and /api/user/{userID}/my_bookables/{bookableID}/slots/{slotID} respectively. Hence, it can be addressed that links are connected to get access to other resources.  </br></br>
+**Statelessness** means that every HTTP request occurs in a complete isolated situation. To be specific, server never store data on a specific request when practice statelessness. When the client makes an HTTP request, it includes all information necessary for the server to fulfil that request. The server never relies on information from previous requests. If that information was important, the client would have sent it again in this request. </br>
+We have  employed Statelessness feature in our API as can be seen that none of the requests possible in our API requires a state saved in the server side, everything needed to realize a request is in the request itself. So states are saved in the client not in the server.</br></br>
 
-In terms of Protocol Semantic, protocol basically define the rules of communication, what is communicated and how it is communicated. The important elements of the protocols are syntax, semantics, and timing. Semantic largely concerns about how is a particular pattern to be interpreted, and what action is to be taken based on that interpretation? For example, does an address identify the route to be taken or the final destination of the message? As we have employed hypermedia in our API, thus we have applied protocol semantic. Our client mainly would be informed about protocol semantic by response. 
+**Connectedness** refers to the structure of connection of different links of other resources in order to get required information. Representations are not always serialized data structures, sometimes they also contain link to other resources. In most RESTful services, representations are hypermedia. </br>
+In our API, as we have practiced hypermedia structure, resources are connected to other resources with hypermedia controls. This is evident with the given state diagram above. To exemplify, consider the client is in the state of uri "/api/user/{userID}/my_bookables/{bookableID}/" and the client can go from this state to the state of uri "/api/user/{userID}/my_bookables/{bookableID}/slots/" using the link relation "slots-of". Hence, all the states in our API are connected with link relations like the example as shown in the diagram above, our API employs connectedness principle.  </br></br>
+
+In terms of Protocol Semantic, protocol basically define the rules of communication, what is communicated and how it is communicated. The important elements of the protocols are syntax, semantics, and timing. Semantic largely concerns about how is a particular pattern to be interpreted, and what action is to be taken based on that interpretation? As we have employed hypermedia in our API, thus we have applied protocol semantic. Our client mainly would be informed about protocol semantic by response. 
 
 
 
