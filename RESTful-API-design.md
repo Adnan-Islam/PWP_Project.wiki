@@ -265,6 +265,8 @@ You can get a maximum of 13.75 points in this section:
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
 
+https://bookingmanagementsystem1.docs.apiary.io/#
+
 
 
 ## REST conformance
@@ -336,7 +338,8 @@ In terms of Protocol Semantic, protocol basically define the rules of communicat
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|API Design|All|6 hrs| 
+|Filling up Table|Berk|2 hrs| 
+|Diagram|Hassan|4 hrs| 
+|REST Conformance|Adnan|3 hrs|
+|Documentation|All|6 hrs| 
