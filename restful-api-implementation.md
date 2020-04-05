@@ -78,14 +78,14 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 |  Resource name       | Resource url | Status |
 |:-------------------: |:------------:|:--------------------:|
-|User collection      |/api/user/             | Implemented |
-|User item       |/api/user/{userID}/              | Implemented |
-|Bookables collection of a User|/api/user/{userID}/my_bookables/| Implemented |
-|Bookable item of a User|/api/user/{userID}/my_bookables/{bookableID}/| Implemented |
-|Bookables collection|/api/user/{userID}/bookables/| Implemented |
+|User collection      |/api/user/             | Implemented (POST) |
+|User item       |/api/user/{userID}/              | Implemented (GET, PUT) |
+|Bookables collection of a User|/api/user/{userID}/my_bookables/| Implemented (GET, POST)|
+|Bookable item of a User|/api/user/{userID}/my_bookables/{bookableID}/| Implemented (GET, PUT, DELETE)|
+|Bookables collection|/api/user/{userID}/bookables/| Implemented (GET)|
 |Bookable item|/api/user/{userID}/bookables/{bookableID}/| NOT Implemented |
-|Slots of a Bookable owned by the User|/api/user/{userID}/my_bookables/{bookableID}/slots/| Implemented |
-|Slot item of a Bookable owned by the User|/api/user/{userID}/my_bookables/{bookableID}/slots/{slotID}/| Implemented |
+|Slots of a Bookable owned by the User|/api/user/{userID}/my_bookables/{bookableID}/slots/| Implemented (GET, POST)|
+|Slot item of a Bookable owned by the User|/api/user/{userID}/my_bookables/{bookableID}/slots/{slotID}/| Implemented (GET,PUT,DELETE)|
 |Slots collection of a bookable|/api/user/{userID}/bookables/{bookableID}/slots/| NOT Implemented |
 |Bookrequest to a slot|/api/user/{userID}/bookables/{bookableID}/slots/{slotID}/bookrequest/| NOT Implemented |
 |received bookrequest of a user|/api/user/{userID}/received_bookrequests/| NOT Implemented |
