@@ -76,7 +76,21 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 :pencil2: *Write here your text*
 
-
+|  Resource name       | Resource url | Status |
+|:-------------------: |:------------:|:--------------------:|
+|User collection      |/api/user/             | Implemented |
+|User item       |/api/user/{userID}/              | Implemented |
+|Bookables collection of a User|/api/user/{userID}/my_bookables/| Implemented |
+|Bookable item of a User|/api/user/{userID}/my_bookables/{bookableID}/| Implemented |
+|Bookables collection|/api/user/{userID}/bookables/| Implemented |
+|Bookable item|/api/user/{userID}/bookables/{bookableID}/| NOT Implemented |
+|Slots of a Bookable owned by the User|/api/user/{userID}/my_bookables/{bookableID}/slots/| Implemented |
+|Slot item of a Bookable owned by the User|/api/user/{userID}/my_bookables/{bookableID}/slots/{slotID}/| Implemented |
+|Slots collection of a bookable|/api/user/{userID}/bookables/{bookableID}/slots/| NOT Implemented |
+|Bookrequest to a slot|/api/user/{userID}/bookables/{bookableID}/slots/{slotID}/bookrequest/| NOT Implemented |
+|received bookrequest of a user|/api/user/{userID}/received_bookrequests/| NOT Implemented |
+|bookrequest item|/api/user/{userID}/received_bookrequests/{bookrequestID}/| NOT Implemented |
+|sent bookrequest of a user|/api/user/{userID}/sent_bookrequests/| NOT Implemented |
 
 ## Resources implementation
 <details>
