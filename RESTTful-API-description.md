@@ -281,7 +281,7 @@ References:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Api Description and Its uses|Adnan| 4 hours | 
-|Main Concepts and Relations|Kursat|3 hours| 
-|Related Work|Hassan|3 hours|  
-|General discussion on project and checking each others work at the end| all | 2 hours| 
+|API Description and Its uses|Adnan| 6 hours | 
+|Main Concepts and Relations|Berk|5 hours| 
+|Related Work|Hassan|6 hours|  
+|General discussion on project and checking each others work at the end| all | 5 hours| 
