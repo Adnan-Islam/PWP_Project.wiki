@@ -215,8 +215,8 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|API Implementation|Hassan|5 hours| 
-|API Implementation |Berk|4 hours| 
-|API Testing| Adnan & Berk|6 hours| 
+|API Implementation|Hassan|15 hours| 
+|API Implementation |Berk|15 hours| 
+|API Testing| Adnan & Berk|20 hours| 
 
 
