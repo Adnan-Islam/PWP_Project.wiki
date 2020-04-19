@@ -338,7 +338,7 @@ In terms of Protocol Semantic, protocol basically define the rules of communicat
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|API Design|All|6 hrs| 
+|API Design|All|15 hrs| 
 |Resources and Relations|Berk|10 hrs| 
 |Diagram|Hassan|15 hrs| 
 |REST Conformance|Adnan|15 hrs|
