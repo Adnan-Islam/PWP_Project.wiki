@@ -76,7 +76,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+We have developed ‘Booking Management System’ API for this course with the intention to provide support towards the clients who need an online system to manage booking or reservation system. In this particular type of API, the expectation of clients varies; therefore, we have tried to include all possible features in our designed API. However, due to time limit we were not able to implement all our resources; we were only able to implement seven key resources. We strongly believe the implementation of all resources would have made our API more fruitful for our clients. To exemplify, we could not implement the resources such as Slots Collection of a bookable (/api/user/{userID}/bookables/{bookableID}/slots/) and Book Request to a slot (/api/user/{userID}/bookables/{bookableID}/slots/{slotID}/bookrequest). These resources are significantly important for client side as these could allow users to see slots of a specific bookable as well as to create a new book request for a specific slot respectively. Therefore, we believe in future, implementation of all resources should be emphasized to make the API more effective.
 
 
 
@@ -115,7 +115,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
+The key lesson that we have learned throughout this project is designing and documentation of API. We can say now, we possess adequate knowledge regarding API designing and documentation. It has been realized that in API development, designing part is very crucial. Consequently, if we do the project after finishing the course, we would be focusing highly on designing part. Additionally, we have also developed skill about API documentation. We believe that along with other factors, documentation is also exceedingly important for any API development. 
 
 
 
@@ -154,7 +154,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+We have been through some key phases of API development during this project which certainly help us to develop new skills. In our opinion, the most difficult part was to design the required resources for our project and the implementation of them. Although we had to spend huge amount of time to figure out the best possible ways of developing the resources, however we have educated some significantly new skills during that time frame. Considering the challenges of implementation process of our project, we can say there were not too many easy tasks. However, comparing to others, in our point of view, database design was considerably easier than other tasks.  
 
 
 
@@ -192,14 +192,14 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+To be fair and honest, the course is very well designed and developed. It is very practical life focused course. This course eventually helped us to develop new skills. To be specific, we were not very well familiar with Python before, however due to the proper guideline and instructions, we were able to enhance our skills and develop the API using Python. In our opinion, the way materials for this course are provided should not be changed like, using Lovelace and GitHub. We found that these methods are helpful. We also find the meeting after each deadline is truly beneficial as we can understand whether we are doing our project in right way or not, also help us to understand where to improve or amendment is required. In terms of shortcomings, we would request to provide few more exercise classes if possible as we realized exercise classes are significantly supportive to overcome programming weakness.
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Lesson Learnt|Adnan|3 hours| 
+|Future Work|Berk|4 hours| 
+|Comment about the project|Hassan|4 hours| 
+|Comment about the course|All|4 hours| 
+
