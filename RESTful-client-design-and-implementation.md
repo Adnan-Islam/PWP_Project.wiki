@@ -75,7 +75,7 @@ You can get a maximum of 1.0 points in this section:
 
 </details>
 
----
+The API we have developed is ‘Booking Management System’ - intended function is to provide service for any online booking or reservation system. Clients who need online reservation system are the targeted customers. This API would be beneficial for small business, doctor appointment, library booking, and so on. User would prefer to apply this API due its simple functionality as well as its pleasant user interface design. In our API, we have employed GET, PUT, POST and DELETE functionality that is provided by RESTful API. Using our API, a user can perform those mentioned functionalities.
 
 ### Functional requirements
 
@@ -114,7 +114,7 @@ You can get a maximum of 2.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+Considering a use case of online car booking system where user want to sign up, log in and want to book a car for a specific time period. Before doing so, user would also like to see the available options and details of the available cars. Subsequently, user prefer to have the option to delete his/her booking or edit. Besides, user can change username as well if its required. All above mentioned functionalities can be provided through our API. To illustrate, user collection resources allow user to sign up and user item resource is used to log in. In order to see the available bookable items (cars), bookable collection of a user resource is applied. Slot of a bookable owned by user resource permits user to see single slot for a specific bookable (car) such as user can see reservation detail and he/she can change reservation time or car using this resource.
 
 
 
