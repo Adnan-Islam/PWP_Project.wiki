@@ -153,7 +153,8 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+Please go through shared google drive link to find our UI sketch:<br>
+https://drive.google.com/drive/folders/1Kcy4SjkQ2RdaL5lsYMSqRXe5T6N-0ozn?usp=sharing
 
 ### Screen workflow
 
@@ -190,7 +191,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+In our UI design part, it is mentioned that which clickable button will direct to which page. Therefore, it is considered that page navigation is already provided. 
 
 ## Client implementation
 
@@ -266,13 +267,13 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+Please find the screenshots regarding final version of implementation of client side. <br>
+https://drive.google.com/drive/folders/1FJgR_booCwquJp-6ZecW5-IRTty47pcN?usp=sharing
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|changing project structure to suggested structure|Berk|5 hours| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Changing project structure to suggested structure|Berk|5 hours| 
+|Implement client part|Hassan|8 hours| 
+|Design client part|Adnan|7 hours| 
+|Test and check client part|All|6 hours| 
